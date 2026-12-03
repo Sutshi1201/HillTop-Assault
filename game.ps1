@@ -390,7 +390,7 @@ switch($choice)
   Write-Host "          HIGH SCORE           " -ForegroundColor Yellow
   Write-Host "===============================" -ForegroundColor Red
   Write-Host ""
-  Write-Host "       BEST DISTANCE SCORE"
+  Write-Host "       BEST SCORE"
   Write-Host ""
   Write-Host "          $highscore" -ForegroundColor Green
   Write-Host ""
